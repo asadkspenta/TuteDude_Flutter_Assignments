@@ -25,10 +25,12 @@ class _HomePageState extends State<HomePage> {
           ),),
         ),
         body: Center(
-          child: Image(
-            image: AssetImage("assets/owl.jpg"),
-            //image: NetworkImage("https://imgs.search.brave.com/DiOT-ZUTajZh8e7OeIGiyN7uUxNUMdQUybR5jMcfgcE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA5LzM5LzY2LzY3/LzM2MF9GXzkzOTY2/NjcwMF9NQlZFSkNx/U2hIYmdERTI0Mzd3/U0g1YUptdG5uendu/Ty5qcGc"),
-
+          child: Image.asset(
+            'assets/owl.jpg',
+            width: 500,
+            height: 500,
+            fit: BoxFit.contain,
+            alignment: Alignment.center,
           ),
         ),
       ),
